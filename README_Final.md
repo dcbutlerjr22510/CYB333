@@ -6,16 +6,20 @@ This final script is a python-based strength analyzer with a simple graphical in
 
 ** Strength Scoring ** 
   - This feature rates the input password from very weak to very strong based on the passwords length, character variety and the calculated randomness of the password entered.
+    
 ** Attack Pattern Detection ** 
   - Common/Dictionary passwords
   - Keyboard walks
   - Character repetition
   - Year/date patterns
   - Basic character substitutions
+  
 ** Live Breach Checking **
   - This live breach checking utilizes the API from Have I Been Pwned and transmits only the first 5 characters of the hash
+    
 ** Actionable Feedback **
   - After the password is analyzed, the GUI will list out specific vulnerabilities and improvement suggestions
+    
 ** Simple GUI **
   - Simple popout GUI (modal) that masks password input and then shows results in a clean dialog
 
