@@ -27,6 +27,7 @@ This final script is a python-based strength analyzer with a simple graphical in
 
 - Python 3.7+
 - Standard libraries (tkinter, hashlib, re, urllib)
+  
     **** Note **** Tkinter, while included in most Python installations may need to be loaded separately on Linux systems.  If needed utilize preferred installation method and reference _python3-tk_.
 
 ## Installation
@@ -62,6 +63,7 @@ python PasswordAnalyzer.py
 | Contains special characters    | +2     |
 
 **Penalties** 
+
 The following applies penalties for:
 - Exact matches to common passwords
 - Substring matches of common words
@@ -78,7 +80,7 @@ The following applies penalties for:
 - All analysis except the optional breach check happens locally.
 
 ## Example Output
-
+```
 Strength Rating: Moderate (5/10)
 ----------------------------------------
 
@@ -89,4 +91,4 @@ Keyboard Walk Risk: Contains a predictable keyboard sequence.
 SUGGESTED IMPROVEMENTS:
 - Use 12 or more characters to resist brute-force attacks.
 - Include special characters (e.g., !, @, #, $).
-
+```
