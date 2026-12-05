@@ -28,7 +28,7 @@ This final script is a python-based strength analyzer with a simple graphical in
 - Python 3.7+
 - Standard libraries (tkinter, hashlib, re, urllib)
   
-    **** Note **** Tkinter, while included in most Python installations may need to be loaded separately on Linux systems.  If needed utilize preferred installation method and reference _python3-tk_.
+    ** Note ** Tkinter, while included in most Python installations may need to be loaded separately on Linux systems.  If needed utilize preferred installation method and reference _python3-tk_.
 
 ## Installation
 
