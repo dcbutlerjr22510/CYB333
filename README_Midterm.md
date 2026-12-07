@@ -59,6 +59,7 @@ The scanner **only** allows for the following hosts (based on legality and ethic
   - 127.0.0.1
   - localhost
   - scanme.nmap.org
+
 Any other target is rejected with a security error.
 
 ### Features
