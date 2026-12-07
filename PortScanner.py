@@ -73,10 +73,16 @@ def get_valid_port(prompt):
 if __name__ == "__main__":
     print("=== Authorized Python Port Scanner ===")
     target = input("Enter target host (localhost or scanme.nmap.org): ").strip()
-    start = get_valid_port("Enter starting port (e.g., 20): ")
-    end = get_valid_port("Enter ending port (e.g., 100): ")
 
-    if start > end:
-        print("[ERROR] Starting port cannot be greater than ending port.")
+    # Check authorization right away
+    if target.lower() not in AUTHORIZED_TARGETS:
+        print(f"[SECURITY ERROR] '{target}' is not an authorized target.")
+        print(f"Allowed targets: {', '.join(AUTHORIZED_TARGETS)}")
     else:
-        scan_ports(target, start, end)
+        start = get_valid_port("Enter starting port (e.g., 20): ")
+        end = get_valid_port("Enter ending port (e.g., 100): ")
+
+        if start > end:
+            print("[ERROR] Starting port cannot be greater than ending port.")
+        else:
+            scan_ports(target, start, end)
