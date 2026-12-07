@@ -1,4 +1,3 @@
-python
 import socket
 
 # Server connection details (must match server.py)
